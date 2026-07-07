@@ -27,6 +27,10 @@
 		{
 			"File": "Archives/2026-04-24/data.i",
 			"Hash_CRC32": "FDBADED8"
+		},
+		{
+			"File": "Archives/2026-06-18/data.i",
+			"Hash_CRC32": "BAB70881"
 		}
 	]
 }
