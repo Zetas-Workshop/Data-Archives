@@ -47,6 +47,10 @@
 		{
 			"File": "Archives/2026-09-16/data.i",
 			"Hash_CRC32": "A633B603"
+		},
+		{
+			"File": "Archives/2026-12-02/data.i",
+			"Hash_CRC32": "4A8308DA"
 		}
 	]
 }
